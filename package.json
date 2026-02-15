@@ -1,0 +1,19 @@
+{
+  "name": "cicd-pipeline",
+  "version": "1.0.0",
+  "description": "End-to-end CI/CD pipeline project using Docker, Kubernetes, and Github Actions",
+  "keywords": [
+    "devops",
+    "cicd",
+    "docker",
+    "kubernetes",
+    "github-actions"
+  ],
+  "license": "MIT",
+  "author": "Shashwat Anand",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  }
+}
